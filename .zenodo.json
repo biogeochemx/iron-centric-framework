@@ -1,0 +1,39 @@
+{
+  "title": "An iron-centric framework for tracking redox biogeochemistry in paddy soils: reproducible code for Figures 1, 3, and 4",
+  "description": "Reproducible code and figures for the paper \"An iron-centric framework for tracking redox biogeochemistry in paddy soils.\" The repository contains the Jupyter notebooks (Fig1.ipynb, Fig3.ipynb, Fig4.ipynb) that generate Figures 1, 3, and 4, together with the input data (data/F2_Fe.csv, data/F2_As.csv) and pre-rendered figure outputs (figures/).",
+  "creators": [
+    {
+      "name": "Huangfu, Qianrui",
+      "affiliation": "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen 361021, China; Zhejiang Key Laboratory of Urban Environmental Processes and Pollution Control, Chinese Academy of Sciences Haixi Industrial Technology Innovation Center in Beilun, Ningbo 315830, China"
+    },
+    {
+      "name": "Shen, Luoqin",
+      "affiliation": "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen 361021, China; College of Resources and Environment, University of Chinese Academy of Sciences, Beijing 100049, China"
+    },
+    {
+      "name": "Ni, Bang",
+      "affiliation": "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen 361021, China; Zhejiang Key Laboratory of Urban Environmental Processes and Pollution Control, Chinese Academy of Sciences Haixi Industrial Technology Innovation Center in Beilun, Ningbo 315830, China"
+    },
+    {
+      "name": "Du, Shuai",
+      "affiliation": "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen 361021, China; Zhejiang Key Laboratory of Urban Environmental Processes and Pollution Control, Chinese Academy of Sciences Haixi Industrial Technology Innovation Center in Beilun, Ningbo 315830, China"
+    },
+    {
+      "name": "Zhang, Sha",
+      "affiliation": "State Key Laboratory of Regional and Urban Ecology, Ningbo Observation and Research Station, Institute of Urban Environment, Chinese Academy of Sciences, Xiamen 361021, China; Zhejiang Key Laboratory of Urban Environmental Processes and Pollution Control, Chinese Academy of Sciences Haixi Industrial Technology Innovation Center in Beilun, Ningbo 315830, China",
+      "orcid": "0000-0002-8080-5073"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "iron",
+    "arsenic",
+    "redox biogeochemistry",
+    "paddy soil",
+    "porewater",
+    "dissolved iron",
+    "ferric hydrolysis"
+  ]
+}
